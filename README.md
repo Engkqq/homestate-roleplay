@@ -1,5 +1,5 @@
 <div align="center">
-  <h1><s>Homestate Roleplay</s></h1>
+  <img src="banner.png" alt="Homestate Banner" width="100%">
   <p>Halo, selamat datang direpository <strong>Homestate Roleplay</strong>.</p>
   <p><em>Repositori resmi untuk pengembangan dan arsip proyek server Homestate Roleplay.</em></p>
 </div>
